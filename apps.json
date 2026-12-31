@@ -1,0 +1,580 @@
+{
+  "name": "LC Source",
+  "identifier": "io.github.duolaxing.lc-source",
+  "subtitle": "阅读、影音与工具",
+  "description": "LiveContainer 应用订阅源。安装包从各项目发布页或官网下载。",
+  "sourceURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json",
+  "website": "https://duolaxing.github.io/LC-Source/",
+  "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/source.png",
+  "tintColor": "#2458df",
+  "nsfw": true,
+  "apps": [
+    {
+      "name": "轻悦时光",
+      "bundleIdentifier": "com.q9uo11.nread",
+      "developerName": "轻悦时光",
+      "localizedDescription": "电子书阅读与本地书库",
+      "version": "2.2.1230",
+      "versionDate": "2026-12-30",
+      "downloadURL": "https://gitcode.com/q9uo123/qysg/releases/download/2.2.1230/ios1230.ipa",
+      "size": 57062825,
+      "versions": [
+        {
+          "version": "2.2.1230",
+          "date": "2026-12-30",
+          "downloadURL": "https://gitcode.com/q9uo123/qysg/releases/download/2.2.1230/ios1230.ipa",
+          "size": 57062825,
+          "buildVersion": "305",
+          "buildNumber": "305",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:9e41ce570a31d5f3b9bc3547d98e10491f93f0444010bb66ede45e0e8e577cef"
+        }
+      ],
+      "tintColor": "#1686b9",
+      "subtitle": "电子书阅读与本地书库",
+      "website": "http://down.qread.xyz/download/ios",
+      "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/q0.png",
+      "lcCategory": "阅读"
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "localizedDescription": "漫画阅读与书架管理",
+      "version": "0.9.1",
+      "versionDate": "2026-11-30T19:57:32Z",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+      "size": 15039389,
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18"
+        }
+      ],
+      "iconURL": "https://aidoku.app/images/apple-touch-icon.png",
+      "tintColor": "#f34063",
+      "subtitle": "漫画阅读与书架管理",
+      "website": "https://github.com/Aidoku/Aidoku/releases",
+      "lcCategory": "阅读"
+    },
+    {
+      "name": "ALink Apps+",
+      "bundleIdentifier": "com.pcgger.alink.apps.plus",
+      "developerName": "pcgger",
+      "localizedDescription": "跨平台应用管理",
+      "version": "1.4.8",
+      "versionDate": "2026-12-31T01:17:03Z",
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
+      "size": 580419455,
+      "versions": [
+        {
+          "version": "1.4.8",
+          "date": "2026-12-31T01:17:03Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
+          "size": 580419455,
+          "buildVersion": "366",
+          "buildNumber": "366",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:340a8f0920eb4435fe237756491d7a8a5e6a14f1092712c8ac9b2ec328e60cf4"
+        }
+      ],
+      "tintColor": "#562da0",
+      "subtitle": "跨平台应用管理",
+      "website": "https://github.com/pcgger/alink-apps-plus/releases",
+      "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/a2.png",
+      "lcCategory": "工具"
+    },
+    {
+      "name": "AniCh",
+      "bundleIdentifier": "app.anich",
+      "developerName": "Sle2p",
+      "localizedDescription": "番剧播放与弹幕",
+      "version": "1.5.32",
+      "versionDate": "2026-12-19T13:42:45Z",
+      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+      "size": 41738581,
+      "versions": [
+        {
+          "version": "1.5.32",
+          "date": "2026-12-19T13:42:45Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "minOSVersion": "12.0",
+          "assetDigest": "sha256:8b53edf9e817a23e4c0007747b5a348b93ad2629cf54080e91150b4178c95efb"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sle2p/AniCh/1.5.32/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#33548a",
+      "subtitle": "番剧播放与弹幕",
+      "website": "https://github.com/Sle2p/AniCh/releases",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.ligg.animeflow",
+      "developerName": "openAnimeFlow",
+      "localizedDescription": "追番与 Bangumi 同步。新版使用新包名，升级前请导出数据。",
+      "version": "2.8.2",
+      "versionDate": "2026-12-27T14:50:43Z",
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
+      "size": 40144782,
+      "versions": [
+        {
+          "version": "2.8.2",
+          "date": "2026-12-27T14:50:43Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
+          "size": 40144782,
+          "buildVersion": "2.8.2",
+          "buildNumber": "2.8.2",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:575dcde7c2ac9fe36aca65e302025fd803c97dd48f1eba32b457aaa528d2fbbb"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/openAnimeFlow/AnimeFlow/v2.8.2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#334dc6",
+      "subtitle": "追番与 Bangumi 同步。新版使用新包名，升级前请导出数据。",
+      "website": "https://github.com/openAnimeFlow/AnimeFlow/releases",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "localizedDescription": "番剧检索与观看记录",
+      "version": "6.5.1",
+      "versionDate": "2026-12-30T00:22:07Z",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+      "size": 49913460,
+      "versions": [
+        {
+          "version": "6.5.1",
+          "date": "2026-12-30T00:22:07Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460,
+          "buildVersion": "6.5.199",
+          "buildNumber": "6.5.199",
+          "minOSVersion": "16.0",
+          "assetDigest": "sha256:1535ad4fb2310c67d259ce3502862b7c1277a000097c69dfb8dc727a676f82fd"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/open-ani/animeko/v6.6.0-beta01/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#364d89",
+      "subtitle": "番剧检索与观看记录",
+      "website": "https://github.com/open-ani/animeko/releases",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "Baka",
+      "bundleIdentifier": "ani.baka",
+      "developerName": "AniBakaBaka",
+      "localizedDescription": "AniBaka · 番剧播放和弹幕",
+      "version": "5.3.1",
+      "versionDate": "2026-12-26T12:26:21Z",
+      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+      "size": 22595812,
+      "versions": [
+        {
+          "version": "5.3.1",
+          "date": "2026-12-26T12:26:21Z",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+          "size": 22595812,
+          "buildVersion": "261226",
+          "buildNumber": "261226",
+          "minOSVersion": "13.0",
+          "assetDigest": "sha256:f01b1060b3d84c20c439cf329b3e06b419afa5302593b3227226e7e22aa5a2a5"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/AniBakaBaka/AniBaka/5.3.1+261226/ios/Runner/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#469cd9",
+      "subtitle": "AniBaka · 番剧播放和弹幕",
+      "website": "https://github.com/AniBakaBaka/AniBaka/releases",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "Bangumi",
+      "bundleIdentifier": "tv.bangumi.czy0729",
+      "developerName": "czy0729",
+      "localizedDescription": "番组收藏与进度管理",
+      "version": "8.42.4",
+      "versionDate": "2026-12-02T13:24:49Z",
+      "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+      "size": 30154735,
+      "versions": [
+        {
+          "version": "8.42.4",
+          "date": "2026-12-02T13:24:49Z",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+          "size": 30154735,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "minOSVersion": "16.4",
+          "assetDigest": "sha256:86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336"
+        }
+      ],
+      "tintColor": "#cd5d86",
+      "subtitle": "番组收藏与进度管理",
+      "website": "https://github.com/czy0729/Bangumi/releases",
+      "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/bg7.png",
+      "lcCategory": "工具"
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "breeze-project-org",
+      "localizedDescription": "漫画阅读与收藏",
+      "version": "3.1.5",
+      "versionDate": "2026-12-23T10:23:15Z",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+      "size": 29619872,
+      "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-12-23T10:23:15Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "size": 29619872,
+          "buildVersion": "2228",
+          "buildNumber": "2228",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:dd484cbef44a0af39f19c88235abdfff5f8d6567a3f1cbbc96a5f62922ca07da"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/breeze-project-org/Breeze/v3.1.5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#d63441",
+      "subtitle": "漫画阅读与收藏",
+      "website": "https://github.com/breeze-project-org/Breeze/releases",
+      "lcCategory": "阅读"
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "localizedDescription": "音乐播放与曲库管理",
+      "version": "0.1.7",
+      "versionDate": "2026-12-14T03:56:52Z",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "size": 11253583,
+      "versions": [
+        {
+          "version": "0.1.7",
+          "date": "2026-12-14T03:56:52Z",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
+          "buildVersion": "102",
+          "buildNumber": "102",
+          "minOSVersion": "16.0",
+          "assetDigest": "sha256:282a00b780a00fc96f3bc8834e0fec045cfd2f2b17370986bbbda979529ddcc5"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/main/docs/assets/icon.png",
+      "tintColor": "#2c7af2",
+      "subtitle": "音乐播放与曲库管理",
+      "website": "https://github.com/Wow-CaiCai/Coda/releases",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "claration",
+      "localizedDescription": "iOS 应用签名与安装管理，版本取自 IPA 内部。",
+      "version": "2.10.0",
+      "versionDate": "2026-12-09T05:49:34Z",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 14207944,
+      "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2026-12-09T05:49:34Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "buildVersion": "2.10.0",
+          "buildNumber": "2.10.0",
+          "minOSVersion": "16.0",
+          "assetDigest": "sha256:5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/f10.png",
+      "tintColor": "#735ade",
+      "subtitle": "iOS 应用签名与安装管理，版本取自 IPA 内部。",
+      "website": "https://github.com/claration/feather/releases",
+      "lcCategory": "工具"
+    },
+    {
+      "name": "Guoguo",
+      "bundleIdentifier": "com.example.dongmangongheguo",
+      "developerName": "动漫共和国",
+      "localizedDescription": "动漫共和国 iOS 客户端",
+      "version": "1.0.0",
+      "versionDate": "2025-02-14",
+      "downloadURL": "https://vfiles.gtimg.cn/wuji_open/demo.ipa",
+      "size": 37208573,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2025-02-14",
+          "downloadURL": "https://vfiles.gtimg.cn/wuji_open/demo.ipa",
+          "size": 37208573,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "tintColor": "#1695c5",
+      "subtitle": "动漫共和国 iOS 客户端",
+      "website": "https://oneghg.com/ios.html",
+      "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/g11.png",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "跨平台动画播放器",
+      "version": "2.5.2",
+      "versionDate": "2026-12-28T12:51:57Z",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+      "size": 31508308,
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-28T12:51:57Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308,
+          "buildVersion": "20502",
+          "buildNumber": "20502",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/2.5.2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#6d9633",
+      "subtitle": "跨平台动画播放器",
+      "website": "https://github.com/Predidit/Kazumi/releases",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "Kira",
+      "bundleIdentifier": "io.github.caolib.kira",
+      "developerName": "caolib",
+      "localizedDescription": "漫画和轻小说阅读器",
+      "version": "1.7.12",
+      "versionDate": "2026-12-25T09:35:01Z",
+      "downloadURL": "https://github.com/caolib/kira/releases/download/v1.7.12/kira-1.7.12%2B742-ios-unsigned.ipa",
+      "size": 18388852,
+      "versions": [
+        {
+          "version": "1.7.12",
+          "date": "2026-12-25T09:35:01Z",
+          "downloadURL": "https://github.com/caolib/kira/releases/download/v1.7.12/kira-1.7.12%2B742-ios-unsigned.ipa",
+          "size": 18388852,
+          "buildVersion": "742",
+          "buildNumber": "742",
+          "minOSVersion": "14.0",
+          "assetDigest": "sha256:186d5639a5ad106128ec366526e7d5a5ed186ab3cdcaf6c92adb54fa70acf576"
+        }
+      ],
+      "tintColor": "#b53f48",
+      "subtitle": "漫画和轻小说阅读器",
+      "website": "https://github.com/caolib/kira/releases",
+      "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/k13.png",
+      "lcCategory": "阅读"
+    },
+    {
+      "name": "Lanerc",
+      "bundleIdentifier": "com.lanerc.app.lanercApp",
+      "developerName": "Lanerc",
+      "localizedDescription": "动画浏览与播放",
+      "version": "1.0.8",
+      "versionDate": "2026-08-11",
+      "downloadURL": "https://edu-30130.sz.gfp.tencent-cloud.com/ide-file/8c3b7406738683ba232abd796ad08850.ipa",
+      "size": 38549437,
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-08-11",
+          "downloadURL": "https://edu-30130.sz.gfp.tencent-cloud.com/ide-file/8c3b7406738683ba232abd796ad08850.ipa",
+          "size": 38549437,
+          "buildVersion": "32",
+          "buildNumber": "32",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:ecf5ee0d4a8c27d85f14b1911dddf3537f1bea6327e172c8e39d8c6ad07f6e5d"
+        }
+      ],
+      "tintColor": "#7795d4",
+      "subtitle": "动画浏览与播放",
+      "website": "https://tv.lanerc.app/",
+      "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/l14.png",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "localizedDescription": "Pixiv 插画与小说浏览",
+      "version": "3.0.4",
+      "versionDate": "2026-12-30T15:14:11Z",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa",
+      "size": 31854532,
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-30T15:14:11Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa",
+          "size": 31854532,
+          "buildVersion": "581",
+          "buildNumber": "581",
+          "minOSVersion": "26.0",
+          "assetDigest": "sha256:af4bdcfff30504da766d000b33b680771b3124eafa1e54ea615acbaec956216d"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/main/docs/posters/pixap-logo.png",
+      "tintColor": "#138bd7",
+      "subtitle": "Pixiv 插画与小说浏览",
+      "website": "https://github.com/Duke486/PixAP/releases",
+      "lcCategory": "阅读"
+    },
+    {
+      "name": "VeneraX",
+      "bundleIdentifier": "io.github.kyosee.venera",
+      "developerName": "Kyosee",
+      "localizedDescription": "支持翻译的漫画阅读器",
+      "version": "3.0.7",
+      "versionDate": "2026-12-27T01:38:12Z",
+      "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa",
+      "size": 41448398,
+      "versions": [
+        {
+          "version": "3.0.7",
+          "date": "2026-12-27T01:38:12Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa",
+          "size": 41448398,
+          "buildVersion": "273",
+          "buildNumber": "273",
+          "minOSVersion": "15.1",
+          "assetDigest": "sha256:d32734f644977b61e76384e348fc05a477b98a7d23f16243666de5f98658dce7"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.8-beta.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#5733b0",
+      "subtitle": "支持翻译的漫画阅读器",
+      "website": "https://github.com/Kyosee/VeneraX/releases",
+      "lcCategory": "阅读"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "iOS 文件管理器",
+      "version": "0.9.95",
+      "versionDate": "2026-12-28T20:18:21Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+      "size": 4448155,
+      "versions": [
+        {
+          "version": "0.9.95",
+          "date": "2026-12-28T20:18:21Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "size": 4448155,
+          "buildVersion": "164",
+          "buildNumber": "164",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:c177e098789f6c333f48a929fab64077e063db19c89006408602aeeef2a2d509"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "tintColor": "#126689",
+      "subtitle": "iOS 文件管理器",
+      "website": "https://github.com/kolbicz/WQFiles/releases",
+      "lcCategory": "工具"
+    },
+    {
+      "name": "Pica Comic",
+      "bundleIdentifier": "com.github.pacalini.picaComic",
+      "developerName": "ccbkv",
+      "localizedDescription": "漫画阅读器 · ccbkv 分支",
+      "version": "5.1.3",
+      "versionDate": "2026-11-22T18:19:56Z",
+      "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.3/PicaComic-5.1.3-app-ios-build_no_sign.ipa",
+      "size": 31853757,
+      "versions": [
+        {
+          "version": "5.1.3",
+          "date": "2026-11-22T18:19:56Z",
+          "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.3/PicaComic-5.1.3-app-ios-build_no_sign.ipa",
+          "size": 31853757,
+          "buildVersion": "46208",
+          "buildNumber": "46208",
+          "minOSVersion": "15.1",
+          "assetDigest": "sha256:159dd3d26fa94051eb842c4151bbb493fefec9611df36e4338eaeec249e80ac8"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/ccbkv/PicaComic/5.1.3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#ea6464",
+      "subtitle": "漫画阅读器 · ccbkv 分支",
+      "website": "https://github.com/ccbkv/PicaComic/releases",
+      "lcCategory": "阅读"
+    },
+    {
+      "name": "Han1me+",
+      "bundleIdentifier": "com.liar.han1mePlus",
+      "developerName": "1wc10086",
+      "localizedDescription": "跨平台视频客户端",
+      "version": "1.2.7",
+      "versionDate": "2026-12-06T04:12:36Z",
+      "downloadURL": "https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.7/iphone.arm64.ipa",
+      "size": 20011677,
+      "versions": [
+        {
+          "version": "1.2.7",
+          "date": "2026-12-06T04:12:36Z",
+          "downloadURL": "https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.7/iphone.arm64.ipa",
+          "size": 20011677,
+          "buildVersion": "28",
+          "buildNumber": "28",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:f6c2684b152708e2f454a1a5fde4d8279b9aedc9b6f7fec59aacb577e6d5e0df"
+        }
+      ],
+      "tintColor": "#27385a",
+      "subtitle": "跨平台视频客户端",
+      "website": "https://github.com/1wc10086/Han1mePlus/releases",
+      "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/hplus19.png",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "VeneraNext",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "localizedDescription": "VeneraNext 漫画阅读器",
+      "version": "1.21.0",
+      "versionDate": "2026-12-22T12:14:47Z",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+      "size": 22276471,
+      "versions": [
+        {
+          "version": "1.21.0",
+          "date": "2026-12-22T12:14:47Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+          "size": 22276471,
+          "buildVersion": "260",
+          "buildNumber": "260",
+          "minOSVersion": "14.0",
+          "assetDigest": "sha256:d4a51c0d8f45a74828362796a48b0c1a144bcadf04a744d15c8232c2c1805125"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/v1.21.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#117ab4",
+      "subtitle": "VeneraNext 漫画阅读器",
+      "website": "https://github.com/CyrilPeng/Venera-Next/releases",
+      "lcCategory": "阅读"
+    }
+  ],
+  "news": []
+}
