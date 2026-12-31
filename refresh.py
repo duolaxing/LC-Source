@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import plistlib
 import re
+import subprocess
 import tempfile
 from urllib.parse import urlsplit, urljoin
 from urllib.request import Request, urlopen
@@ -53,6 +54,13 @@ def request(url, timeout=25):
 
 
 def document(url):
+    if os.name == "nt" and url in {"https://tv.lanerc.app/", "https://v.lanerc.app/"}:
+        # Schannel can retrieve missing intermediate certificates. Keep verification enabled.
+        program = str(Path(os.environ["SystemRoot"]) / "System32" / "curl.exe")
+        data = subprocess.check_output([program, "--fail", "--silent", "--show-error",
+                                        "--location", "--proto", "=https", "--max-time", "35",
+                                        "--max-filesize", "4194304", url], timeout=42)
+        return data.decode("utf-8")
     with request(url) as r:
         return r.read(4 * 1024**2).decode("utf-8")
 
