@@ -1,6 +1,6 @@
 """Update existing entries only. Never run or redistribute the downloaded programs."""
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 import hashlib
@@ -201,6 +201,34 @@ def update_readme(feed):
                     text.split(end)[1], encoding="utf-8")
 
 
+def monthly_report(results, now):
+    """Keep the first usable catalog check in each Beijing calendar month."""
+    now = now.astimezone(timezone(timedelta(hours=8)))
+    reports = FILE.parent / "reports"
+    path = reports / f"{now:%Y-%m}.md"
+    if path.exists():
+        return
+    failed = sum(flag == "保留原记录" for _, flag in results)
+    if failed == len(results):
+        return
+    updated = sum(flag == "更新" for _, flag in results)
+    lines = [f"# {now:%Y-%m} 订阅源检查报告", "",
+             f"北京时间 {now:%Y-%m-%d %H:%M} · 当月首次有效检查", "",
+             f"共 {len(results)} 款，已核对 {len(results)-failed} 款，其中更新 {updated} 款，另有 {failed} 款沿用旧记录。", "",
+             "本报告反映检查时的上游版本，不包含任何设备的安装信息。", ""]
+    run = os.environ.get("GITHUB_RUN_ID", "")
+    if run.isdecimal():
+        lines += [f"[本次运行](https://github.com/duolaxing/LC-Source/actions/runs/{run})", ""]
+    lines += ["| 应用 | 版本 | 构建号 | 检查结果 |", "|---|---|---|---|"]
+    for app, flag in results:
+        build = app["versions"][0].get("buildNumber", "")
+        if not re.fullmatch(r"[0-9A-Za-z._-]{1,64}", str(build)):
+            build = "—"
+        lines.append(f"| {app['name']} | {app['version']} | {build} | {flag} |")
+    reports.mkdir(exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def main():
     feed = json.loads(FILE.read_text(encoding="utf-8"))
     validate(feed)
@@ -216,6 +244,7 @@ def main():
     require(any(flag != "保留原记录" for _, flag in results), "all upstream checks failed")
     FILE.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     update_readme(feed)
+    monthly_report(results, datetime.now(timezone.utc))
 
 
 if __name__ == "__main__":
