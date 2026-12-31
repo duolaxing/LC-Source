@@ -15,7 +15,6 @@ from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
 FILE = Path(__file__).with_name("apps.json")
-CHANNELS = {"轻悦时光", "Guoguo", "Lanerc"}
 MAX_SIZE = 1200 * 1024**2
 
 
@@ -81,9 +80,19 @@ def candidate(a):
         require(re.fullmatch(re.escape(prefix) + r"ios[0-9]*\.ipa", asset["url"]), "unexpected GitCode asset")
         return asset["url"], asset["size"], "sha256:" + asset["sha256"], rel["date"]
     if name in ("Guoguo", "Lanerc"):
-        parser = Links()
-        parser.feed(document(a["website"]))
-        url, = parser.urls
+        pages = [a["website"]]
+        if name == "Lanerc":
+            pages.append("https://v.lanerc.app/")
+        for page in pages:
+            try:
+                parser = Links()
+                parser.feed(document(page))
+                url, = parser.urls
+                break
+            except (OSError, ValueError) as error:
+                print(name, page, str(error)[:140])
+                if page == pages[-1]:
+                    raise
         url = urljoin(a["website"], url)
         old = urlsplit(a["downloadURL"])
         u = urlsplit(url)
@@ -158,6 +167,32 @@ def guarded(a):
         return a, "保留原记录"
 
 
+def catalog(feed):
+    result = []
+    for category in ("阅读", "影音", "工具"):
+        result.extend([f"### {category}", "", "| 应用与上游 | 版本 | 最低 iOS | 安装包 |", "|:---|:---|:---|---:|"])
+        for a in feed["apps"]:
+            if a["lcCategory"] != category:
+                continue
+            v = a["versions"][0]
+            minimum = v["minOSVersion"]
+            require(re.fullmatch(r"[0-9.]+", minimum), "bad system version")
+            url = v["downloadURL"].replace("(", "%28").replace(")", "%29")
+            require(not re.search(r"[\\|<>\s]", url), "bad URL")
+            result.append(f"| [{a['name']}]({a['website']}) | {v['version']} | {minimum} | [↓ {v['size']/1e6:.1f} MB]({url}) |")
+        result.append("")
+    return "\n".join(result)
+
+
+def update_readme(feed):
+    path = FILE.with_name("README.md")
+    start, end = "<!-- apps -->", "<!-- /apps -->"
+    text = path.read_text(encoding="utf-8")
+    require(text.count(start) == text.count(end) == 1, "catalog markers missing")
+    path.write_text(text.split(start)[0] + start + "\n" + catalog(feed) + "\n" + end +
+                    text.split(end)[1], encoding="utf-8")
+
+
 def main():
     feed = json.loads(FILE.read_text(encoding="utf-8"))
     validate(feed)
@@ -172,6 +207,7 @@ def main():
             print("\n".join(rows), file=f)
     require(any(flag != "保留原记录" for _, flag in results), "all upstream checks failed")
     FILE.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    update_readme(feed)
 
 
 if __name__ == "__main__":

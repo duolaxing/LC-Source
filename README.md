@@ -1,31 +1,73 @@
+<div align="center">
+<img src="assets/source.png" width="70" alt="LC Source">
+
 # LC Source
 
-为 LiveContainer 整理的 21 款 iOS 应用。清单链接到上游 GitHub Releases 或开发者网站，仓库不托管安装包。
+**LiveContainer 应用订阅源**　·　21 款应用　·　每日检查两次
 
-**[打开订阅页](https://duolaxing.github.io/LC-Source/)** · [查看 JSON](https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json) · [检查记录](https://github.com/duolaxing/LC-Source/actions)
+[![添加到 LiveContainer](assets/add.svg)](https://altdirect.app/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fduolaxing%2FLC-Source%2Fmain%2Fapps.json&r=livecontainer&preview=false)
 
-## 添加订阅
+[阅读](#阅读)　·　[影音](#影音)　·　[工具](#工具)　·　[更新记录](https://github.com/duolaxing/LC-Source/actions/workflows/refresh.yml)
 
-用 iPhone 打开订阅页，点「添加到 LC」。也可以在 LiveContainer → 源 → ＋ 粘贴下面的地址。
+</div>
+
+## 订阅地址
+
+在 iPhone 上点击上方按钮通过 AltDirect 打开 LiveContainer，或复制下面的地址到 **LiveContainer → 源 → ＋**。
 
 ```text
 https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json
 ```
 
-订阅源只更新应用目录。安装前请检查项目来源、版本、最低系统要求和包名，备份重要数据。部分应用含成人内容。第三方应用的兼容性和安全性请自行判断。
+也可以用手机扫描下方二维码打开本页。
 
-## 应用
+<img src="assets/qr.svg" width="145" alt="手机扫码打开应用目录">
 
-| 分类 | 应用 |
-|---|---|
-| 阅读 | 轻悦时光、Aidoku、Breeze、Kira、PixAP、VeneraX、Pica Comic、VeneraNext |
-| 影音 | AniCh、AnimeFlow、Animeko、Baka、Coda、Guoguo、Kazumi、Lanerc、Han1me+ |
-| 工具 | ALink Apps+、Bangumi、Feather、WQ Files |
+## 应用目录
 
-- AnimeFlow 使用 `com.ligg.animeflow`。旧版 `com.ligg.anime_flow` 用户请先导出数据，再按新应用安装。
-- 版本以 IPA 主应用 Info.plist 为准，可能与发布标签不同。
-- Guoguo、Lanerc 的下载路径可能更换或复用，页面日期取自文件修改时间或检查时间。
-- 订阅页以 GitHub Raw 的 apps.json 为准，网络异常时显示 Pages 随附清单。
+点击应用名查看发布页，点击大小下载对应版本的 IPA。应用由各项目发布，仓库只维护索引。部分应用含成人内容。
+
+> [!IMPORTANT]
+> 安装前请检查来源、包名和系统要求，先备份数据。AnimeFlow 使用新包名 `com.ligg.animeflow`，旧版 `com.ligg.anime_flow` 用户请先导出数据。订阅不会自动覆盖已安装的应用。
+
+<!-- apps -->
+### 阅读
+
+| 应用与上游 | 版本 | 最低 iOS | 安装包 |
+|:---|:---|:---|---:|
+| [轻悦时光](http://down.qread.xyz/download/ios) | 2.2.1230 | 15.0 | [↓ 57.1 MB](https://gitcode.com/q9uo123/qysg/releases/download/2.2.1230/ios1230.ipa) |
+| [Aidoku](https://github.com/Aidoku/Aidoku/releases) | 0.9.1 | 15.0 | [↓ 15.0 MB](https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa) |
+| [Breeze](https://github.com/breeze-project-org/Breeze/releases) | 3.1.5 | 15.0 | [↓ 29.6 MB](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa) |
+| [Kira](https://github.com/caolib/kira/releases) | 1.7.12 | 14.0 | [↓ 18.4 MB](https://github.com/caolib/kira/releases/download/v1.7.12/kira-1.7.12%2B742-ios-unsigned.ipa) |
+| [PixAP](https://github.com/Duke486/PixAP/releases) | 3.0.4 | 26.0 | [↓ 31.9 MB](https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa) |
+| [VeneraX](https://github.com/Kyosee/VeneraX/releases) | 3.0.7 | 15.1 | [↓ 41.4 MB](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa) |
+| [Pica Comic](https://github.com/ccbkv/PicaComic/releases) | 5.1.5 | 15.1 | [↓ 31.9 MB](https://github.com/ccbkv/PicaComic/releases/download/5.1.5/PicaComic-5.1.5-app-ios-build_no_sign.ipa) |
+| [VeneraNext](https://github.com/CyrilPeng/Venera-Next/releases) | 1.22.0 | 14.0 | [↓ 22.4 MB](https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa) |
+
+### 影音
+
+| 应用与上游 | 版本 | 最低 iOS | 安装包 |
+|:---|:---|:---|---:|
+| [AniCh](https://github.com/Sle2p/AniCh/releases) | 1.5.32 | 12.0 | [↓ 41.7 MB](https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa) |
+| [AnimeFlow](https://github.com/openAnimeFlow/AnimeFlow/releases) | 2.8.2 | 15.0 | [↓ 40.1 MB](https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa) |
+| [Animeko](https://github.com/open-ani/animeko/releases) | 6.5.1 | 16.0 | [↓ 49.9 MB](https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa) |
+| [Baka](https://github.com/AniBakaBaka/AniBaka/releases) | 5.3.1 | 13.0 | [↓ 22.6 MB](https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa) |
+| [Coda](https://github.com/Wow-CaiCai/Coda/releases) | 0.1.7 | 16.0 | [↓ 11.3 MB](https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa) |
+| [Guoguo](https://oneghg.com/ios.html) | 1.0.0 | 12.0 | [↓ 37.2 MB](https://vfiles.gtimg.cn/wuji_open/demo.ipa) |
+| [Kazumi](https://github.com/Predidit/Kazumi/releases) | 2.5.2 | 15.0 | [↓ 31.5 MB](https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa) |
+| [Lanerc](https://tv.lanerc.app/) | 1.0.8 | 15.0 | [↓ 38.5 MB](https://edu-30130.sz.gfp.tencent-cloud.com/ide-file/8c3b7406738683ba232abd796ad08850.ipa) |
+| [Han1me+](https://github.com/1wc10086/Han1mePlus/releases) | 1.2.7 | 15.0 | [↓ 20.0 MB](https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.7/iphone.arm64.ipa) |
+
+### 工具
+
+| 应用与上游 | 版本 | 最低 iOS | 安装包 |
+|:---|:---|:---|---:|
+| [ALink Apps+](https://github.com/pcgger/alink-apps-plus/releases) | 1.4.8 | 15.0 | [↓ 580.4 MB](https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa) |
+| [Bangumi](https://github.com/czy0729/Bangumi/releases) | 8.42.4 | 16.4 | [↓ 30.2 MB](https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa) |
+| [Feather](https://github.com/claration/feather/releases) | 2.10.0 | 16.0 | [↓ 14.2 MB](https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa) |
+| [WQ Files](https://github.com/kolbicz/WQFiles/releases) | 0.9.95 | 15.0 | [↓ 4.4 MB](https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa) |
+
+<!-- /apps -->
 
 ## 维护
 

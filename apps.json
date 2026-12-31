@@ -4,7 +4,7 @@
   "subtitle": "阅读、影音与工具",
   "description": "LiveContainer 应用订阅源。安装包从各项目发布页或官网下载。",
   "sourceURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json",
-  "website": "https://duolaxing.github.io/LC-Source/",
+  "website": "https://github.com/duolaxing/LC-Source#readme",
   "iconURL": "https://raw.githubusercontent.com/duolaxing/LC-Source/main/assets/source.png",
   "tintColor": "#2458df",
   "nsfw": true,
