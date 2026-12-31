@@ -319,11 +319,12 @@
         {
           "version": "1.0.0",
           "date": "2025-02-14",
-          "downloadURL": "https://vfiles.gtimg.cn/wuji_open/demo.ipa",
           "size": 37208573,
-          "buildVersion": "1",
+          "downloadURL": "https://vfiles.gtimg.cn/wuji_open/demo.ipa",
           "buildNumber": "1",
-          "minOSVersion": "12.0"
+          "buildVersion": "1",
+          "minOSVersion": "12.0",
+          "assetDigest": "sha256:b947cff366f364bd33bdf426d40ef1b212656b4859d16a9cdd58c818cd277f97"
         }
       ],
       "tintColor": "#1695c5",
@@ -499,20 +500,20 @@
       "bundleIdentifier": "com.github.pacalini.picaComic",
       "developerName": "ccbkv",
       "localizedDescription": "漫画阅读器 · ccbkv 分支",
-      "version": "5.1.3",
-      "versionDate": "2026-11-22T18:19:56Z",
-      "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.3/PicaComic-5.1.3-app-ios-build_no_sign.ipa",
-      "size": 31853757,
+      "version": "5.1.5",
+      "versionDate": "2026-12-31T15:22:32Z",
+      "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.5/PicaComic-5.1.5-app-ios-build_no_sign.ipa",
+      "size": 31893241,
       "versions": [
         {
-          "version": "5.1.3",
-          "date": "2026-11-22T18:19:56Z",
-          "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.3/PicaComic-5.1.3-app-ios-build_no_sign.ipa",
-          "size": 31853757,
-          "buildVersion": "46208",
-          "buildNumber": "46208",
+          "version": "5.1.5",
+          "date": "2026-12-31T15:22:32Z",
+          "size": 31893241,
+          "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.5/PicaComic-5.1.5-app-ios-build_no_sign.ipa",
+          "buildNumber": "46209",
+          "buildVersion": "46209",
           "minOSVersion": "15.1",
-          "assetDigest": "sha256:159dd3d26fa94051eb842c4151bbb493fefec9611df36e4338eaeec249e80ac8"
+          "assetDigest": "sha256:9a16697eaa429afb78110aba71a720ee14bd23b991d869ac72b08881e43df91f"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/ccbkv/PicaComic/5.1.3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
@@ -553,20 +554,20 @@
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "CyrilPeng",
       "localizedDescription": "VeneraNext 漫画阅读器",
-      "version": "1.21.0",
-      "versionDate": "2026-12-22T12:14:47Z",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
-      "size": 22276471,
+      "version": "1.22.0",
+      "versionDate": "2026-12-31T16:01:29Z",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa",
+      "size": 22421966,
       "versions": [
         {
-          "version": "1.21.0",
-          "date": "2026-12-22T12:14:47Z",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
-          "size": 22276471,
-          "buildVersion": "260",
-          "buildNumber": "260",
+          "version": "1.22.0",
+          "date": "2026-12-31T16:01:29Z",
+          "size": 22421966,
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa",
+          "buildNumber": "261",
+          "buildVersion": "261",
           "minOSVersion": "14.0",
-          "assetDigest": "sha256:d4a51c0d8f45a74828362796a48b0c1a144bcadf04a744d15c8232c2c1805125"
+          "assetDigest": "sha256:e6bf1f3274734999f8261b117c8817cd899eb3e362b88c291235c75275829cfe"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/v1.21.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
