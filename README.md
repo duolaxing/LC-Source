@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json
 
 ## 应用目录
 
-点击应用名查看发布页，点击大小下载对应版本的 IPA。应用由各项目发布，仓库只维护索引。部分应用含成人内容。
+点击应用名查看发布页，点击大小下载对应版本的 IPA。应用由各项目发布，仓库只维护索引。
 
 > [!IMPORTANT]
 > 安装前请检查来源、包名和系统要求，先备份数据。AnimeFlow 使用新包名 `com.ligg.animeflow`，旧版 `com.ligg.anime_flow` 用户请先导出数据。订阅不会自动覆盖已安装的应用。
