@@ -32,7 +32,7 @@ def num(value):
 
 def validate(feed):
     apps = feed["apps"]
-    require(len(apps) == len({a["bundleIdentifier"] for a in apps}) == 21, "wrong app count")
+    require(len(apps) == len({a["bundleIdentifier"] for a in apps}) == 23, "wrong app count")
     for a in apps:
         v = a["versions"][0]
         require(a["name"] and a["bundleIdentifier"] and v["minOSVersion"], "missing fields")

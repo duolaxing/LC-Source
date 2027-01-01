@@ -3,7 +3,7 @@
 
 # LC Source
 
-**LiveContainer 应用订阅源**　·　21 款应用　·　每日检查两次
+**LiveContainer 应用订阅源**　·　23 款应用　·　每日检查两次
 
 [![添加到 LiveContainer](assets/add.svg)](https://altdirect.app/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fduolaxing%2FLC-Source%2Fmain%2Fapps.json&r=livecontainer&preview=false)
 
@@ -43,6 +43,7 @@ https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json
 | [VeneraX](https://github.com/Kyosee/VeneraX/releases) | 3.0.7 | 15.1 | [↓ 41.4 MB](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa) |
 | [Pica Comic](https://github.com/ccbkv/PicaComic/releases) | 5.1.5 | 15.1 | [↓ 31.9 MB](https://github.com/ccbkv/PicaComic/releases/download/5.1.5/PicaComic-5.1.5-app-ios-build_no_sign.ipa) |
 | [VeneraNext](https://github.com/CyrilPeng/Venera-Next/releases) | 1.22.0 | 14.0 | [↓ 22.4 MB](https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa) |
+| [Wenku8 Flutter](https://github.com/mikufoxxx/Wenku8_Flutter/releases) | 0.5.7 | 15.0 | [↓ 38.4 MB](https://github.com/mikufoxxx/Wenku8_Flutter/releases/download/v0.5.7/wenku8-0.5.7-ios-unsigned.ipa) |
 
 ### 影音
 
@@ -57,6 +58,7 @@ https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json
 | [Kazumi](https://github.com/Predidit/Kazumi/releases) | 2.5.2 | 15.0 | [↓ 31.5 MB](https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa) |
 | [Lanerc](https://tv.lanerc.app/) | 1.0.8 | 15.0 | [↓ 38.5 MB](https://edu-30130.sz.gfp.tencent-cloud.com/ide-file/8c3b7406738683ba232abd796ad08850.ipa) |
 | [Han1me+](https://github.com/1wc10086/Han1mePlus/releases) | 1.2.7 | 15.0 | [↓ 20.0 MB](https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.7/iphone.arm64.ipa) |
+| [Kazumi-Swift](https://github.com/LinkPass888/Kazumi-Swift/releases) | 3.2.3 | 26.0 | [↓ 21.1 MB](https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa) |
 
 ### 工具
 
@@ -71,7 +73,7 @@ https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json
 
 ## 维护
 
-GitHub Actions 计划在北京时间每天 11:23 和 23:23 检查，也可在「更新应用目录」中手动运行。18 款 GitHub 应用从各项目正式发布中选取唯一 IPA，另外 3 款读取轻悦时光官网的 GitCode 地址、动漫共和国和 Lanerc 官网按钮。若上游链接换域名、安装包标识改变或检查失败，保留原记录。查看运行摘要可区分「已检查」「更新」和「保留原记录」。
+GitHub Actions 计划在北京时间每天 11:23 和 23:23 检查，也可在「更新应用目录」中手动运行。20 款 GitHub 应用从各项目正式发布中选取唯一 IPA，另外 3 款读取轻悦时光官网的 GitCode 地址、动漫共和国和 Lanerc 官网按钮。若上游链接换域名、安装包标识改变或检查失败，保留原记录。查看运行摘要可区分「已检查」「更新」和「保留原记录」。
 
 每月按北京时间保存一次[订阅源检查报告](reports/)，记录当月首次有效检查的版本与结果。即使没有新版本，也会提交这份报告。若全部检查失败，会等下次有效检查再生成。报告不收集个人设备的安装信息。
 

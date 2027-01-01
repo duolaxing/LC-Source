@@ -575,6 +575,60 @@
       "subtitle": "VeneraNext 漫画阅读器",
       "website": "https://github.com/CyrilPeng/Venera-Next/releases",
       "lcCategory": "阅读"
+    },
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "localizedDescription": "Kazumi 的 Swift 版，需 iOS 26 或更高版本",
+      "version": "3.2.3",
+      "versionDate": "2026-12-29T05:49:02Z",
+      "size": 21143556,
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "date": "2026-12-29T05:49:02Z",
+          "size": 21143556,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+          "buildNumber": "30203",
+          "buildVersion": "30203",
+          "minOSVersion": "26.0",
+          "assetDigest": "sha256:373260218deeb92f620575d8c2bd9cf1154a5e5c585f5e946ccc0173ce4a4b83"
+        }
+      ],
+      "website": "https://github.com/LinkPass888/Kazumi-Swift/releases",
+      "tintColor": "#53a575",
+      "subtitle": "Kazumi 的 Swift 版，需 iOS 26 或更高版本",
+      "iconURL": "https://raw.githubusercontent.com/LinkPass888/Kazumi-Swift/HEAD/assets/images/logo/app-icon.png",
+      "lcCategory": "影音"
+    },
+    {
+      "name": "Wenku8 Flutter",
+      "bundleIdentifier": "org.mewx.wenku8Flutter",
+      "developerName": "mikufoxxx",
+      "localizedDescription": "轻小说阅读客户端",
+      "version": "0.5.7",
+      "versionDate": "2026-12-24T10:06:01Z",
+      "size": 38426383,
+      "downloadURL": "https://github.com/mikufoxxx/Wenku8_Flutter/releases/download/v0.5.7/wenku8-0.5.7-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.5.7",
+          "date": "2026-12-24T10:06:01Z",
+          "size": 38426383,
+          "downloadURL": "https://github.com/mikufoxxx/Wenku8_Flutter/releases/download/v0.5.7/wenku8-0.5.7-ios-unsigned.ipa",
+          "buildNumber": "2278",
+          "buildVersion": "2278",
+          "minOSVersion": "15.0",
+          "assetDigest": "sha256:3b66daf96b33b6f689beaafa54bbf594309ff4735b3f320344af6f65419d4402"
+        }
+      ],
+      "website": "https://github.com/mikufoxxx/Wenku8_Flutter/releases",
+      "tintColor": "#5077c6",
+      "subtitle": "轻小说阅读客户端",
+      "iconURL": "https://raw.githubusercontent.com/mikufoxxx/Wenku8_Flutter/HEAD/assets/branding/app-icon.png",
+      "lcCategory": "阅读"
     }
   ],
   "news": []
