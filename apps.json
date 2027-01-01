@@ -527,20 +527,20 @@
       "bundleIdentifier": "com.liar.han1mePlus",
       "developerName": "1wc10086",
       "localizedDescription": "跨平台视频客户端",
-      "version": "1.2.7",
-      "versionDate": "2026-12-06T04:12:36Z",
-      "downloadURL": "https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.7/iphone.arm64.ipa",
-      "size": 20011677,
+      "version": "1.2.8",
+      "versionDate": "2027-01-01T03:46:24Z",
+      "downloadURL": "https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.8/iphone.arm64.ipa",
+      "size": 20026528,
       "versions": [
         {
-          "version": "1.2.7",
-          "date": "2026-12-06T04:12:36Z",
-          "downloadURL": "https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.7/iphone.arm64.ipa",
-          "size": 20011677,
-          "buildVersion": "28",
-          "buildNumber": "28",
+          "version": "1.2.8",
+          "date": "2027-01-01T03:46:24Z",
+          "size": 20026528,
+          "downloadURL": "https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.8/iphone.arm64.ipa",
+          "buildNumber": "29",
+          "buildVersion": "29",
           "minOSVersion": "15.0",
-          "assetDigest": "sha256:f6c2684b152708e2f454a1a5fde4d8279b9aedc9b6f7fec59aacb577e6d5e0df"
+          "assetDigest": "sha256:0b33f4dc1c60f2317e3531bc6c60d4b5c3747b3c775b041b9fb4335cf3b4480b"
         }
       ],
       "tintColor": "#27385a",
