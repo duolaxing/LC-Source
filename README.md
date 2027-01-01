@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json
 | [Breeze](https://github.com/breeze-project-org/Breeze/releases) | 3.1.5 | 15.0 | [↓ 29.6 MB](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa) |
 | [Kira](https://github.com/caolib/kira/releases) | 1.7.12 | 14.0 | [↓ 18.4 MB](https://github.com/caolib/kira/releases/download/v1.7.12/kira-1.7.12%2B742-ios-unsigned.ipa) |
 | [PixAP](https://github.com/Duke486/PixAP/releases) | 3.0.4 | 26.0 | [↓ 31.9 MB](https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa) |
-| [VeneraX](https://github.com/Kyosee/VeneraX/releases) | 3.0.7 | 15.1 | [↓ 41.4 MB](https://github.com/Kyosee/VeneraX/releases/download/v3.0.7/VeneraX-ios-3.0.7%2B273.ipa) |
+| [VeneraX](https://github.com/Kyosee/VeneraX/releases) | 3.0.8 | 15.1 | [↓ 41.7 MB](https://github.com/Kyosee/VeneraX/releases/download/v3.0.8/VeneraX-ios-3.0.8%2B275.ipa) |
 | [Pica Comic](https://github.com/ccbkv/PicaComic/releases) | 5.1.5 | 15.1 | [↓ 31.9 MB](https://github.com/ccbkv/PicaComic/releases/download/5.1.5/PicaComic-5.1.5-app-ios-build_no_sign.ipa) |
 | [VeneraNext](https://github.com/CyrilPeng/Venera-Next/releases) | 1.22.0 | 14.0 | [↓ 22.4 MB](https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa) |
 | [Wenku8 Flutter](https://github.com/mikufoxxx/Wenku8_Flutter/releases) | 0.5.7 | 15.0 | [↓ 38.4 MB](https://github.com/mikufoxxx/Wenku8_Flutter/releases/download/v0.5.7/wenku8-0.5.7-ios-unsigned.ipa) |
