@@ -581,20 +581,20 @@
       "bundleIdentifier": "com.linkpass.kazumi",
       "developerName": "LinkPass888",
       "localizedDescription": "Kazumi 的 Swift 版，需 iOS 26 或更高版本",
-      "version": "3.2.3",
-      "versionDate": "2026-12-29T05:49:02Z",
-      "size": 21143556,
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+      "version": "3.2.4",
+      "versionDate": "2027-01-01T12:35:37Z",
+      "size": 21189714,
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
       "versions": [
         {
-          "version": "3.2.3",
-          "date": "2026-12-29T05:49:02Z",
-          "size": 21143556,
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
-          "buildNumber": "30203",
-          "buildVersion": "30203",
+          "version": "3.2.4",
+          "date": "2027-01-01T12:35:37Z",
+          "size": 21189714,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+          "buildNumber": "30204",
+          "buildVersion": "30204",
           "minOSVersion": "26.0",
-          "assetDigest": "sha256:373260218deeb92f620575d8c2bd9cf1154a5e5c585f5e946ccc0173ce4a4b83"
+          "assetDigest": "sha256:6a26de0013db0c5b86e8886f50439309758ba4a11857df765ec8611f945d3f53"
         }
       ],
       "website": "https://github.com/LinkPass888/Kazumi-Swift/releases",

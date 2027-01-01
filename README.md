@@ -58,7 +58,7 @@ https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json
 | [Kazumi](https://github.com/Predidit/Kazumi/releases) | 2.5.2 | 15.0 | [↓ 31.5 MB](https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa) |
 | [Lanerc](https://tv.lanerc.app/) | 1.0.8 | 15.0 | [↓ 38.5 MB](https://edu-30130.sz.gfp.tencent-cloud.com/ide-file/8c3b7406738683ba232abd796ad08850.ipa) |
 | [Han1me+](https://github.com/1wc10086/Han1mePlus/releases) | 1.2.8 | 15.0 | [↓ 20.0 MB](https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.8/iphone.arm64.ipa) |
-| [Kazumi-Swift](https://github.com/LinkPass888/Kazumi-Swift/releases) | 3.2.3 | 26.0 | [↓ 21.1 MB](https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa) |
+| [Kazumi-Swift](https://github.com/LinkPass888/Kazumi-Swift/releases) | 3.2.4 | 26.0 | [↓ 21.2 MB](https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa) |
 
 ### 工具
 
