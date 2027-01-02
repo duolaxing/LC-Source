@@ -51,20 +51,20 @@ https://raw.githubusercontent.com/duolaxing/LC-Source/main/apps.json
 |:---|:---|:---|---:|
 | [AniCh](https://github.com/Sle2p/AniCh/releases) | 1.5.32 | 12.0 | [↓ 41.7 MB](https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa) |
 | [AnimeFlow](https://github.com/openAnimeFlow/AnimeFlow/releases) | 2.8.2 | 15.0 | [↓ 40.1 MB](https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa) |
-| [Animeko](https://github.com/open-ani/animeko/releases) | 6.5.1 | 16.0 | [↓ 49.9 MB](https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa) |
+| [Animeko](https://github.com/open-ani/animeko/releases) | 6.5.2 | 16.0 | [↓ 49.9 MB](https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa) |
 | [Baka](https://github.com/AniBakaBaka/AniBaka/releases) | 5.3.1 | 13.0 | [↓ 22.6 MB](https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa) |
 | [Coda](https://github.com/Wow-CaiCai/Coda/releases) | 0.1.7 | 16.0 | [↓ 11.3 MB](https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa) |
 | [Guoguo](https://oneghg.com/ios.html) | 1.0.0 | 12.0 | [↓ 37.2 MB](https://vfiles.gtimg.cn/wuji_open/demo.ipa) |
 | [Kazumi](https://github.com/Predidit/Kazumi/releases) | 2.5.2 | 15.0 | [↓ 31.5 MB](https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa) |
 | [Lanerc](https://tv.lanerc.app/) | 1.0.8 | 15.0 | [↓ 38.5 MB](https://edu-30130.sz.gfp.tencent-cloud.com/ide-file/8c3b7406738683ba232abd796ad08850.ipa) |
 | [Han1me+](https://github.com/1wc10086/Han1mePlus/releases) | 1.2.8 | 15.0 | [↓ 20.0 MB](https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.8/iphone.arm64.ipa) |
-| [Kazumi-Swift](https://github.com/LinkPass888/Kazumi-Swift/releases) | 3.2.4 | 26.0 | [↓ 21.2 MB](https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa) |
+| [Kazumi-Swift](https://github.com/LinkPass888/Kazumi-Swift/releases) | 3.2.5 | 26.0 | [↓ 21.2 MB](https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.5/Kazumi_ios_v3.2.5_no_sign.ipa) |
 
 ### 工具
 
 | 应用与上游 | 版本 | 最低 iOS | 安装包 |
 |:---|:---|:---|---:|
-| [ALink Apps+](https://github.com/pcgger/alink-apps-plus/releases) | 1.4.8 | 15.0 | [↓ 580.4 MB](https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa) |
+| [ALink Apps+](https://github.com/pcgger/alink-apps-plus/releases) | 1.4.9 | 15.0 | [↓ 579.6 MB](https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build370/ALink-Apps-Plus-1.4.9-build370.ipa) |
 | [Bangumi](https://github.com/czy0729/Bangumi/releases) | 8.42.4 | 16.4 | [↓ 30.2 MB](https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa) |
 | [Feather](https://github.com/claration/feather/releases) | 2.10.0 | 16.0 | [↓ 14.2 MB](https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa) |
 | [WQ Files](https://github.com/kolbicz/WQFiles/releases) | 0.9.95 | 15.0 | [↓ 4.4 MB](https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa) |
